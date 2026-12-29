@@ -1,0 +1,54 @@
+{
+  "background_color": "#ffffff",
+  "description": "A fun 3d simulator car game",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Car driving simulator 3d",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Car driving simulator 3d",
+  "start_url": "/",
+  "theme_color": "#eeeeee",
+  "icons": [
+    {
+      "src": "https://img.itch.zone/aW1nLzM1MzAzMjQ2LnBuZw==/32x32%23/0TNXLQ.png",
+      "type": "image/png",
+      "sizes": "32x32",
+      "isSquare": true,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 32,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    },
+    {
+      "src": "https://img.itch.zone/aW1nLzM1MzAzMjQ2LnBuZw==/original/COTqfz.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "isSquare": true,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 512,
+      "is512x512": true,
+      "is256x256": false,
+      "is192x192": false
+    },
+    {
+      "src": "https://orewapain.itch.io/favicon.ico",
+      "type": "image/x-icon",
+      "sizes": "32x32",
+      "isSquare": true,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 32,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ],
+  "id": "Car driving simulator 3d"
+}
