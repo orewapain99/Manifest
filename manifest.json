@@ -1,0 +1,28 @@
+{
+  "background_color": "#ffffff",
+  "description": "Play in your browser",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Car driving simulator 3d",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Car driving simulator 3d",
+  "start_url": "/",
+  "theme_color": "#eeeeee",
+  "icons": [
+    {
+      "src": "https://orewapain.itch.io/favicon.ico",
+      "type": "image/x-icon",
+      "sizes": "32x32",
+      "isSquare": true,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 32,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ],
+  "id": "Car driving simulator 3d"
+}
